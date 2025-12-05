@@ -1,15 +1,14 @@
-import React from 'react'
-
-function ContentBox() {
-  return (
-    <div className='w-full h-full py-1 flex justify-start items-center'>
-        <div>
-
-        <h1 className='text-white text-xl font-bold '>Supper 30</h1>
-        <p className='text-white text-lg'>Moradabad,Uttar Pradesh</p>
+function ContentBox({ count }: { count: any }) {
+    return (
+        <div className='w-full h-full py-1 flex justify-start items-center'>
+            <div>
+                <h1 className='text-white text-xl font-bold'>
+                    Supper {count?.count}
+                </h1>
+                <p className='text-white text-lg'>Moradabad, Uttar Pradesh</p>
+            </div>
         </div>
-    </div>
-  )
+    )
 }
 
 export default ContentBox
